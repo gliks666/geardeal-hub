@@ -1,0 +1,33 @@
+title: "GearDeal Hub"
+description: "Honest reviews and best deals on coffee gear, 3D printers, and off-road equipment."
+baseurl: ""
+url: "https://gliks666.github.io"
+
+# Author
+author:
+  name: "GearDeal Hub Team"
+  email: "contact@yoursite.com"
+
+# Build settings
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+# Navigation
+header_pages:
+  - about.md
+  - privacy-policy.md
+
+# Minima theme settings
+minima:
+  skin: classic
+
+# Permalink style
+permalink: /:categories/:title/
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
